@@ -34,7 +34,8 @@
   },
   "config": {
     "mongodbMemoryServer": {
-      "disablePostinstall": "1"
+      "disablePostinstall": "1",
+      "version": "7.0.14"
     }
   }
 }
